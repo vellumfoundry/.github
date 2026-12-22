@@ -1,6 +1,5 @@
 ![Vellum Foundry](https://raw.githubusercontent.com/vellumfoundry/.github/main/profile/header.png)
 
-Why can't we play music and grab samples from our phones through our MPCs over Bluetooth?
 The hardware is there. The MPC Live 3 is a complete standalone with built in battery and speaker, but you have to run a cable to connect it to your phone? Seems ridiculous. 
 
 This plugin let's you stream over bluetooth. Now your Live 3 is a bluetooth speaker. 
