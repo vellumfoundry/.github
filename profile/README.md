@@ -5,7 +5,7 @@ The bluetooth hardware is there. The MPC Live 3 is a complete standalone with bu
 This plugin let's you stream over bluetooth. Now your Live 3 is a bluetooth speaker. 
 From there you can capture samples, slice, and export. 
 
-I also play guitar. Sometimes I need to slow a fast line down to figure it out. Other times the guitars are tuned down to E♭ or the recording is a little off A440, and it's easier to change the pitch of the recording than to retune my guitar.
+I also play guitar. Sometimes I need to slow a fast line down to figure it out. Other times the guitars are tuned down to E♭ or the recording isn't in A440, and it's easier to change the pitch of the recording than to retune my guitar.
 So there's a practice tab, too.
 
 I built this for me.
