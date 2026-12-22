@@ -1,6 +1,6 @@
 ![Vellum Foundry](https://raw.githubusercontent.com/vellumfoundry/.github/main/profile/header.png)
 
-The hardware is there. The MPC Live 3 is a complete standalone with built in battery and speaker, but you have to run a cable to connect it to your phone? Seems ridiculous. 
+The bluetooth hardware is there. The MPC Live 3 is a complete standalone with built in battery and speaker, but you have to run a cable to connect it to your phone? Seems ridiculous. 
 
 This plugin let's you stream over bluetooth. Now your Live 3 is a bluetooth speaker. 
 From there you can capture samples, slice, and export. 
